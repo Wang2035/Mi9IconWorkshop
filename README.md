@@ -23,5 +23,5 @@
 [Apache License 2.0](LICENSE)
 
 ## 蓝奏云下载链接（速度快）
-https://wwbsh.lanzout.com/ilwmt4it0a5c
-密码:1234
+https://wwbsh.lanzout.com/ilDCk4j1nura
+提取码：1234
