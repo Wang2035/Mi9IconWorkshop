@@ -23,6 +23,6 @@
 [Apache License 2.0](LICENSE)
 
 ## 蓝奏云下载链接（速度快）
-https://wwbsh.lanzout.com/ilDCk4j1nura
+https://wwbsh.lanzout.com/iExBF4j2nw7i
 
 提取码：1234
